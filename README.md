@@ -201,6 +201,27 @@ Sprint yakunida 34 story point yopildi, 3 story point (mobil interfeys sozlamala
 - Commit xabarlari Conventional Commits uslubida: `feat:`, `fix:`, `docs:`, `ci:`.
 - CI: `.github/workflows/ci.yml` — HTML sintaksisi, yagona fayl talabi va tashqi resurslar yo'qligini tekshiradi.
 
+
+## Laboratoriya hujjatlari
+
+Har bir hujjat Times New Roman 14 shriftida, 1,5 oraliqda, chapdan 2 sm va o'ngdan 3 sm hoshiya bilan tayyorlangan. Hujjatlarda nazariy qism, amaliy qadamlar, kod namunalari, screenshotlar va GitHub havolalari mavjud.
+
+| № | Laboratoriya mavzusi | Hujjat |
+|---|---|---|
+| 1 | Loyiha xartiyasini tuzish. GitHub repozitoriyasini yaratish va sozlash | [01-loyiha-xartiyasi-va-github.docx](hujjatlar/01-loyiha-xartiyasi-va-github.docx) |
+| 2 | User story yozish va baholash. Planning Poker bilan story point belgilash | [02-user-story-planning-poker.docx](hujjatlar/02-user-story-planning-poker.docx) |
+| 3 | Jira'da sprint va backlog sozlash. Git branch va Pull Request amaliyoti | [03-jira-sprint-va-git-pr.docx](hujjatlar/03-jira-sprint-va-git-pr.docx) |
+| 4 | Gantt diagrammasini qurish. Risk registrini tuzish | [04-gantt-va-risk-registri.docx](hujjatlar/04-gantt-va-risk-registri.docx) |
+| 5 | GitHub'da Code Review. GitHub Actions bilan CI pipeline yaratish | [05-code-review-va-ci.docx](hujjatlar/05-code-review-va-ci.docx) |
+| 6 | Sprint retrospektiv o'tkazish. Burndown chart tahlili | [06-sprint-retrospektiva-burndown.docx](hujjatlar/06-sprint-retrospektiva-burndown.docx) |
+| 7 | COCOMO bilan loyiha hajmini baholash. MLOps rejasini tuzish. Yakuniy loyiha himoyasi | [07-cocomo-mlops-himoya.docx](hujjatlar/07-cocomo-mlops-himoya.docx) |
+
+## Qo'shimcha ko'rinishlar
+
+| Davomat sahifasi | Mobil ko'rinish |
+|---|---|
+| ![Davomat](assets/attendance.png) | ![Mobil](assets/mobile.png) |
+
 ## Muallif
 
 **Xabibullayev Abrorjon Azim o'g'li**  
