@@ -10,6 +10,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate-html:
     name: HTML faylni tekshirish
@@ -32,10 +36,20 @@ jobs:
           grep -q '</html>' index.html
           python3 -c "from html.parser import HTMLParser; p=HTMLParser(); p.feed(open('index.html', encoding='utf-8').read()); print('HTML parse: OK')"
 
+      - name: Tashqi resurslar yo'qligi
+        run: |
+          set -e
+          if grep -Eq '<script[^>]+src=[^>]*>|<link[^>]+rel="stylesheet"' index.html; then
+            echo "::error::Tashqi script yoki stylesheet aniqlandi. Ilova bir faylli bo'lishi shart."
+            exit 1
+          fi
+          echo "Tashqi script va stylesheet yo'q: OK"
+
       - name: Xulosa
         run: |
           echo "### CI natijasi" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "- \`index.html\` mavjud: **ha**" >> "$GITHUB_STEP_SUMMARY"
           echo "- HTML sintaksisi: **OK**" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Tashqi resurslar: **tekshirilmoqda**" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Tashqi resurslar: **yo'q**" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Bir faylli arxitektura: **tasdiqlandi**" >> "$GITHUB_STEP_SUMMARY"
